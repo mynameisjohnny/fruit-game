@@ -1,0 +1,243 @@
+{ 
+    
+    "Apple": [
+        
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1203, 117  ,  1118, 247  ,  1010, 331  ,  1080, 106  ,  1125, 63  ,  1166, 56  ,  1194, 72  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1073, 383  ,  1010, 331  ,  1118, 247  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   500, 92  ,  641, 81  ,  712, 91  ,  808, 125  ,  434, 424  ,  319, 302  ,  287, 222  ,  285, 175  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   893, 181  ,  1010, 331  ,  434, 424  ,  808, 125  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1015, 1886  ,  1813, 1413  ,  1745, 1563  ,  1646, 1718  ,  1553, 1818  ,  1460, 1885  ,  1341, 1932  ,  1216, 1944  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1523, 404  ,  1628, 471  ,  1748, 601  ,  1825, 740  ,  1872, 907  ,  1073, 383  ,  1229, 351  ,  1380, 357  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   434, 424  ,  1073, 383  ,  116, 1083  ,  116, 1010  ,  143, 824  ,  203, 669  ,  299, 534  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   434, 424  ,  1010, 331  ,  1073, 383  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   548, 1863  ,  433, 1792  ,  316, 1672  ,  824, 1916  ,  681, 1907  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   210, 1496  ,  145, 1296  ,  116, 1083  ,  1073, 383  ,  1015, 1886  ,  824, 1916  ,  316, 1672  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1073, 383  ,  1884, 1079  ,  1862, 1250  ,  1813, 1413  ,  1015, 1886  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1872, 907  ,  1884, 1079  ,  1073, 383  ]
+        }
+    ]
+    , 
+    "Banana": [
+        
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1356, 141  ,  1408, 119  ,  1553, 115  ,  1584, 160  ,  1611, 416  ,  1371, 384  ,  1321, 238  ,  1322, 180  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   187, 1484  ,  236, 1459  ,  504, 1411  ,  573, 1864  ,  339, 1750  ,  188, 1626  ,  158, 1569  ,  162, 1518  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1611, 416  ,  1783, 615  ,  1831, 728  ,  1841, 958  ,  1775, 1220  ,  1698, 1371  ,  1185, 923  ,  1352, 572  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1352, 572  ,  1371, 384  ,  1611, 416  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1698, 1371  ,  1601, 1504  ,  1505, 1604  ,  1364, 1714  ,  1226, 1791  ,  994, 1182  ,  1185, 923  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1226, 1791  ,  1098, 1840  ,  879, 1273  ,  994, 1182  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   824, 1891  ,  737, 1891  ,  573, 1864  ,  731, 1338  ,  879, 1273  ,  1098, 1840  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   504, 1411  ,  731, 1338  ,  573, 1864  ]
+        }
+    ]
+    , 
+    "Orange": [
+        
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1442, 349  ,  1311, 482  ,  1211, 564  ,  1332, 327  ,  1388, 292  ,  1433, 300  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   941, 133  ,  1023, 170  ,  1105, 231  ,  896, 521  ,  826, 458  ,  753, 341  ,  728, 200  ,  751, 105  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1258, 599  ,  1211, 564  ,  1311, 482  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1105, 231  ,  1168, 313  ,  1198, 387  ,  1211, 564  ,  896, 521  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1567, 739  ,  1674, 879  ,  1735, 1065  ,  1741, 1213  ,  1714, 1357  ,  1644, 1519  ,  1258, 599  ,  1421, 641  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1553, 1644  ,  1411, 1766  ,  1301, 1827  ,  1148, 1878  ,  1004, 1898  ,  952, 1898  ,  1258, 599  ,  1644, 1519  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   761, 539  ,  896, 521  ,  259, 1141  ,  284, 1001  ,  338, 866  ,  406, 761  ,  510, 658  ,  623, 587  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   493, 1711  ,  414, 1627  ,  286, 1390  ,  263, 1281  ,  259, 1141  ,  896, 521  ,  1211, 564  ,  1258, 599  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   286, 1390  ,  414, 1627  ,  332, 1505  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   952, 1898  ,  823, 1882  ,  703, 1844  ,  599, 1790  ,  493, 1711  ,  1258, 599  ]
+        }
+    ]
+    , 
+    "WaterMelon": [
+        
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1101, 291  ,  1043, 282  ,  992, 244  ,  1003, 206  ,  1068, 161  ,  1116, 154  ,  1165, 204  ,  1151, 268  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1003, 206  ,  992, 244  ,  965, 185  ,  972, 100  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1116, 154  ,  1152, 174  ,  1165, 204  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1043, 282  ,  1035, 339  ,  982, 341  ,  992, 244  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   666, 434  ,  1603, 651  ,  1756, 983  ,  1728, 1385  ,  1654, 1540  ,  1545, 1678  ,  1180, 1882  ,  1028, 1901  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   676, 1832  ,  424, 1649  ,  285, 1426  ,  241, 1280  ,  1028, 1901  ,  961, 1901  ,  814, 1882  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1756, 983  ,  1603, 651  ,  1709, 829  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1771, 1099  ,  1763, 1248  ,  1728, 1385  ,  1756, 983  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   241, 1280  ,  226, 1119  ,  348, 714  ,  431, 606  ,  666, 434  ,  1028, 1901  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   574, 484  ,  666, 434  ,  431, 606  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1510, 552  ,  1603, 651  ,  666, 434  ,  982, 341  ,  1035, 339  ,  1221, 388  ,  1350, 440  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   348, 714  ,  226, 1119  ,  238, 988  ,  275, 856  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   424, 1649  ,  676, 1832  ,  556, 1765  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   1426, 1777  ,  1311, 1839  ,  1180, 1882  ,  1545, 1678  ]
+        } ,
+        {
+            "density": 2, "friction": 0, "bounce": 0, 
+            "filter": { "categoryBits": 1, "maskBits": 65535 },
+            "shape": [   359, 1567  ,  285, 1426  ,  424, 1649  ]
+        }
+    ]
+}
